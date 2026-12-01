@@ -1,23 +1,17 @@
 # AGENTS.md — i-droid-02
 
-Regole del progetto. Valgono per chiunque lavori in questa repo, umano o automatico.
+Project rules. They apply to anyone working in this repository, human or automated.
 
-## 1. Autori e commit puliti
+## 3. Automatic push
 
-- Messaggi di commit brevi, in italiano, all'infinito: cosa cambia e perché.
-- L'autore dei commit è `Avvohacker <avvohacker@gmail.com>`.
+- After pushing, verify that GitHub Pages is up to date.
+- No force pushes, no history rewrites.
 
-## 3. Push automatico
+## Context
 
-- Dopo il push verifica che GitHub Pages sia aggiornata.
-- Niente force push, niente riscrittura della storia.
+- `docs/` holds the i-Droid 01 documentation; `site/` is the static site published to GitHub Pages from `main` via GitHub Actions.
+- Cite sources: data, quotes and links — not "I read it somewhere".
 
-## Contesto
+## License
 
-- `docs/` è la documentazione su i-Droid 01; `site/` è il sito statico pubblicato su GitHub Pages dal branch `main` con GitHub Actions.
-- La lingua del progetto è l'italiano; i termini tecnici restano in inglese quando è più chiaro.
-- Le fonti vanno citate: dati, quote e link, non "si dice in giro".
-
-## Licenza
-
-All Rights Reserved. Vedi [LICENSE](LICENSE).
+All Rights Reserved. See [LICENSE](LICENSE).
