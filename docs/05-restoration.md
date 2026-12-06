@@ -117,7 +117,7 @@ There are three routes:
 - [ ] Mechanics cleaned and re-greased
 - [ ] Software route chosen and documented
 
-The same checklist is interactive on the [project website](https://avvohacker.github.io/i-droid-02/#restoration).
+The same checklist is interactive on the [project website](https://avvohacker.github.io/i-droid-02-legacy/#restoration).
 
 ## Credits
 

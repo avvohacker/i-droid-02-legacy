@@ -2,7 +2,7 @@
 
 **i-Droid 01** is the partwork humanoid that De Agostini and RoboTech sold around the world from 2005 to 2011. This repository collects its technical documentation and the plan to bring it back with modern tools.
 
-- **Website:** [avvohacker.github.io/i-droid-02](https://avvohacker.github.io/i-droid-02/)
+- **Website:** [avvohacker.github.io/i-droid-02-legacy](https://avvohacker.github.io/i-droid-02-legacy/)
 - **Documentation:** [docs/](docs/README.md)
 - **License:** All Rights Reserved — see [LICENSE](LICENSE)
 

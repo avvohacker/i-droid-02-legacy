@@ -122,7 +122,7 @@
      ---------------------------------------------------------------------- */
 
   const HARDWARE_DOC =
-    "https://github.com/avvohacker/i-droid-02/blob/main/docs/02-hardware.md";
+    "https://github.com/avvohacker/i-droid-02-legacy/blob/main/docs/02-hardware.md";
 
   const parts = {
     head: {
