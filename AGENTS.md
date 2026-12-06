@@ -2,6 +2,10 @@
 
 Project rules. They apply to anyone working in this repository, human or automated.
 
+## Commit author
+
+- The commit author is `Avvohacker <avvohacker@gmail.com>`.
+
 ## 3. Automatic push
 
 - After pushing, verify that GitHub Pages is up to date.
